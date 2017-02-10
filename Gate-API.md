@@ -1,10 +1,12 @@
-`Gate` will let you define a "gate" and a policy.
+`Gate` will let you define a _gate_ and a _policy_. Both of these terms are simple function that should return a boolean to know if the user is authorised to do an action.
 
 Let's begin by getting the `Gate` facade from `node-fence`.
 
 ```javascript
 const Gate = require('node-fence').Gate
 ```
+
+**Gate.define()**
 
 To define a new gate you will need to call the `define` method.
 
@@ -18,8 +20,11 @@ Gate.define('nameOfTheGate', (user, resource) => {
 
 The parameter of the callback will be send via `Guard`.
 
-You can also define a "policy" by using the `policy` method.
+-- 
 
+**Gate.policy()**
+
+You can also define a "policy" by using the `policy` method.
 
 ```javascript
 Gate.policy(post, PostPolicy)
