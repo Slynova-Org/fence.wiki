@@ -4,3 +4,7 @@
 
 `node-fence` is a framework-agnostic package which provides powerful ACL abilities to [Node.js](https://nodejs.org).<br>
 It lets you easily manage ACL with a fluent API easy to learn and to work with. :rocket:
+
+* [Gate API](https://github.com/Slynova-Org/node-fence/wiki/Gate-API)
+* [Guard API](https://github.com/Slynova-Org/node-fence/wiki/Guard-API)
+* [Examples](https://github.com/Slynova-Org/node-fence/wiki/Examples)
