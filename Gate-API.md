@@ -6,8 +6,9 @@ Let's begin by getting the `Gate` facade from `node-fence`.
 const Gate = require('node-fence').Gate
 ```
 
-**Gate.define()**
+--
 
+**Gate.define()**
 To define a new gate you will need to call the `define` method.
 
 ```javascript
@@ -18,7 +19,7 @@ Gate.define('nameOfTheGate', (user, resource) => {
 })
 ```
 
-The parameter of the callback will be send via `Guard`.
+The parameter of the callback will be send via [Guard]().
 
 -- 
 
