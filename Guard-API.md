@@ -26,6 +26,8 @@ If you don't want to use the short syntax or if you want to specify the user to 
 Guard.can(user).goThroughGate('XXX').for(resource) // true or false
 ```
 
+--
+
 **Guard.allows() & Guard.denies()**
 
 If you have set the default user you are able to use the short syntax.
