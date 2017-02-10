@@ -19,7 +19,7 @@ Gate.define('nameOfTheGate', (user, resource) => {
 })
 ```
 
-The parameter of the callback will be send via [Guard]().
+The parameter of the callback will be send via [Guard](https://github.com/Slynova-Org/node-fence/wiki/Guard-API).
 
 -- 
 
