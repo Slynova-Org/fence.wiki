@@ -25,10 +25,10 @@ The parameter of the callback will be send via [Guard]().
 
 **Gate.policy()**
 
-You can also define a "policy" by using the `policy` method.
+You can also define a _policy_ by using the `policy` method.
 
 ```javascript
 Gate.policy(post, PostPolicy)
 ```
 
-You have more information about [Policy] in the wiki page.
+You have more information about [Policy]() in the wiki page.
