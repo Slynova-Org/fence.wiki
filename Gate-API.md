@@ -1,5 +1,3 @@
-# Gate API
-
 `Gate` will let you define a "gate" and a policy.
 
 Let's begin by getting the `Gate` facade from `node-fence`.
