@@ -24,7 +24,7 @@ Then, somewhere inside your code you need to call Guard to check the policy of a
 ```javascript
 Guard.setDefaultUser({ id: 1 })
 
-if (Guard.allows('seeGreetings')) {
+if (yield Guard.allows('seeGreetings')) {
   console.log('Hello World!')
 }
 
