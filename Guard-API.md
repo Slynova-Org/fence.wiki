@@ -23,7 +23,7 @@ Guard.setDefaultUser({ id: 1, username: 'romainlanz' })
 If you don't want to use the short syntax or if you want to specify the user to check you can use the can method that will chain.
 
 ```javascript
-Guard.can(user).goThroughGate('XXX').for(resource) // true or false
+yield Guard.can(user).goThroughGate('XXX').for(resource) // true or false
 ```
 
 --
@@ -33,9 +33,9 @@ Guard.can(user).goThroughGate('XXX').for(resource) // true or false
 If you have set the default user you are able to use the short syntax.
 
 ```javascript
-Guard.allows('XXX', resource)
+yield Guard.allows('XXX', resource)
 // or
-Guard.denies('XXX', resource)
+yield Guard.denies('XXX', resource)
 ```
 
 There's two methods to let you write fluent code. If `allows` is true, `denies` is false.
