@@ -24,8 +24,6 @@ The parameter of the callback will be send via the [Guard](https://github.com/Sl
 
 ### Writing Policies
 
-**Gate.policy()**
-
 To define a new policy you will need to call the `policy` method on the `Gate` facade.
 
 ```javascript
