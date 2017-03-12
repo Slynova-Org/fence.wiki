@@ -1,15 +1,16 @@
-`Gate` will let you define a _gate_ and a _policy_. Both of these terms are simple function that should return a boolean to know if the user is authorised to do an action.
+### What's a gate & policy?
+Gates are closure that returns a boolean to determine if the user is allowed to perform an action.<br>
+Policies are classes that let you organise your authorisation around a particular model or resource.
 
-Let's begin by getting the `Gate` facade from `node-fence`.
+Those are defined using the `Gate` facade. You need to required it via `node-fence`.
 
 ```javascript
 const Gate = require('node-fence').Gate
 ```
 
---
+### Writing Gates
 
-**Gate.define()**
-To define a new gate you will need to call the `define` method.
+To define a new gate you will need to call the `define` method on the `Gate` facade.
 
 ```javascript
 Gate.define('nameOfTheGate', (user, resource) => {
@@ -19,16 +20,19 @@ Gate.define('nameOfTheGate', (user, resource) => {
 })
 ```
 
-The parameter of the callback will be send via [Guard](https://github.com/Slynova-Org/node-fence/wiki/Guard-API).
+The parameter of the callback will be send via the [Guard](https://github.com/Slynova-Org/node-fence/wiki/Guard-API) facade.
 
--- 
+### Writing Policies
 
 **Gate.policy()**
 
-You can also define a _policy_ by using the `policy` method.
+To define a new policy you will need to call the `policy` method on the `Gate` facade.
 
 ```javascript
+// post is an ES2015 Object
 Gate.policy(post, PostPolicy)
 ```
 
-You have more information about [Policy]() in the wiki page.
+The first argument is the object you want to define the policy for. It can be a [simple JSON](https://github.com/Slynova-Org/node-fence/blob/master/tests/stubs/post.json) or an [ES2015 class](https://github.com/Slynova-Org/node-fence/blob/master/tests/stubs/Post.js).
+
+The policy is an [ES2015 class](https://github.com/Slynova-Org/node-fence/blob/master/tests/stubs/PostPolicy.js).
