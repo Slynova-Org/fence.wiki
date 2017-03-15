@@ -13,7 +13,7 @@ const Gate = require('node-fence').Gate
 To define a new gate you will need to call the `define` method on the `Gate` facade.
 
 ```javascript
-Gate.define('nameOfTheGate', (user, resource) => {
+Gate.define('nameOfTheGate', function * (user, resource) {
   // Write your payload here.
   // You should return a boolean value
   // example: return user.id === resource.author_id
