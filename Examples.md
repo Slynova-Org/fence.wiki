@@ -1,13 +1,11 @@
-The package may seems complicated but it's very simple.
-
-Let's require both Facade from the `node-fence`.
+Let's require both Facade from `node-fence`.
 
 ```javascript
 const Gate = require('node-fence').Gate
 const Guard = require('node-fence').Guard
 ```
 
-Then let's define some _gate_.
+Then let's define some [gate](https://github.com/Slynova-Org/node-fence/wiki/Gate-API) using the `gate` method.
 
 ```javascript
 Gate.define('posts.update', (user, post) => {
@@ -19,9 +17,11 @@ Gate.define('seeGreetings', user => {
 })
 ```
 
-Then, somewhere inside your code you need to call Guard to check the policy of a user.
+Now you are able to call Guard somewhere inside your code to check the authorization of a user.
 
 ```javascript
+// We are defining the default User that Guard will use
+// when he checks a gate/policy.
 Guard.setDefaultUser({ id: 1 })
 
 if (yield Guard.allows('seeGreetings')) {
