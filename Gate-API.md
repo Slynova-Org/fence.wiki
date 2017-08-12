@@ -5,7 +5,7 @@ Policies are classes that let you organise your authorisation around a particula
 Those are defined using the `Gate` facade. You need to required it via `node-fence`.
 
 ```javascript
-const Gate = require('node-fence').Gate
+const { Gate } = require('@slynova/fence')
 ```
 
 ### Writing Gates
