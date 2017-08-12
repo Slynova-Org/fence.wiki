@@ -3,7 +3,7 @@
 Let's begin by getting the `Guard` facade from `node-fence`.
 
 ```javascript
-const Guard = require('node-fence').Guard
+const { Guard } = require('@slynova/fence')
 ```
 
 --
