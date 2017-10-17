@@ -1,8 +1,7 @@
 Let's require both Facade from `node-fence`.
 
 ```javascript
-const Gate = require('node-fence').Gate
-const Guard = require('node-fence').Guard
+const { Gate, Guard } = require('@slynova/fence')
 ```
 
 Then let's define some [gate](https://github.com/Slynova-Org/node-fence/wiki/Gate-API) using the `gate` method.
@@ -24,7 +23,7 @@ Now you are able to call Guard somewhere inside your code to check the authoriza
 // when he checks a gate/policy.
 Guard.setDefaultUser({ id: 1 })
 
-if (yield Guard.allows('seeGreetings')) {
+if (await Guard.allows('seeGreetings')) {
   console.log('Hello World!')
 }
 
