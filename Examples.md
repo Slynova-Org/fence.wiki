@@ -1,10 +1,10 @@
-Let's require both Facade from `node-fence`.
+Let's require both Facades from `node-fence`.
 
 ```javascript
 const { Gate, Guard } = require('@slynova/fence')
 ```
 
-Then let's define some [gate](https://github.com/Slynova-Org/node-fence/wiki/Gate-API) using the `gate` method.
+Then let's define some [gate](https://github.com/Slynova-Org/node-fence/wiki/Gate-API) using `gate`'s method.
 
 ```javascript
 Gate.define('posts.update', (user, post) => {
